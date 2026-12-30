@@ -7,7 +7,7 @@ from fastapi import FastAPI
 from ollama import chat
 from pydantic import BaseModel, create_model
 
-MODEL = os.getenv("MODEL", "qwen2.5:3b")
+MODEL = os.getenv("MODEL") or Path(__file__).with_name("model.txt").read_text().strip()
 INTENTS = json.loads(Path(__file__).with_name("intents.json").read_text())
 
 

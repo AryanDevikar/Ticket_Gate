@@ -1,4 +1,5 @@
 import json
+import os
 import statistics
 import sys
 import time
@@ -15,7 +16,7 @@ with open(path, encoding="utf-8") as f:
 classify(Ticket(text="warm-up"))  # exclude model load time
 valid = category = intent = 0
 total, correct, confusions = Counter(), Counter(), Counter()
-times = []
+times, predictions = [], []
 
 for case in cases:
     start = time.perf_counter()
@@ -27,6 +28,7 @@ for case in cases:
 
     got = result.intent if result else "invalid"
     hit = got == case["intent"]
+    predictions.append({"text": case["text"], "want": case["intent"], "got": got})
     valid += result is not None
     category += bool(result) and result.category == case["category"]
     intent += hit
@@ -57,6 +59,12 @@ if valid / n < 0.98: failures.append("valid JSON below 98%")
 if category / n < 0.90: failures.append("category accuracy below 90%")
 if intent / n < 0.85: failures.append("intent accuracy below 85%")
 if p95 > 6: failures.append("p95 latency above 6s")
+
+if os.getenv("RESULTS"):
+    with open(os.environ["RESULTS"], "w", encoding="utf-8") as f:
+        json.dump({"model": MODEL, "valid": valid / n, "category": category / n,
+                   "intent": intent / n, "p95": p95, "failures": failures,
+                   "predictions": predictions}, f)
 
 print("FAIL: " + "; ".join(failures) if failures else "PASS")
 sys.exit(1 if failures else 0)
