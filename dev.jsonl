@@ -1,0 +1,135 @@
+{"text": "I want assistance cancelling purchase {{Order Number}}", "category": "ORDER", "intent": "cancel_order", "flags": "BL"}
+{"text": "I cannot pay for the last purchase I have made, cancel it", "category": "ORDER", "intent": "cancel_order", "flags": "BCELNV"}
+{"text": "problem with canceling purchase {{Order Number}}", "category": "ORDER", "intent": "cancel_order", "flags": "BL"}
+{"text": "I have a question about canceling order {{Order Number}}", "category": "ORDER", "intent": "cancel_order", "flags": "B"}
+{"text": "I don't know how I can cancel purchase {{Order Number}}", "category": "ORDER", "intent": "cancel_order", "flags": "BL"}
+{"text": "how to edit purchase {{Order Number}}", "category": "ORDER", "intent": "change_order", "flags": "BILQ"}
+{"text": "i need help removing several items from order {{Order Number}}", "category": "ORDER", "intent": "change_order", "flags": "BMQ"}
+{"text": "I mised a product in purchase {{Order Number}}", "category": "ORDER", "intent": "change_order", "flags": "BLZ"}
+{"text": "how do i delete a product from order {{Order Number}}", "category": "ORDER", "intent": "change_order", "flags": "BILQ"}
+{"text": "i nmeed assistance removing some products", "category": "ORDER", "intent": "change_order", "flags": "BLMQZ"}
+{"text": "I need information about modifying my shipping address", "category": "SHIPPING", "intent": "change_shipping_address", "flags": "BL"}
+{"text": "wanna know more about correcting the address", "category": "SHIPPING", "intent": "change_shipping_address", "flags": "BLQ"}
+{"text": "where can I update the shipping address?", "category": "SHIPPING", "intent": "change_shipping_address", "flags": "BIL"}
+{"text": "there are problems trying to correct the address", "category": "SHIPPING", "intent": "change_shipping_address", "flags": "BLM"}
+{"text": "i want  information about changing the address", "category": "SHIPPING", "intent": "change_shipping_address", "flags": "BLQZ"}
+{"text": "what is the early termination fee?", "category": "CANCEL", "intent": "check_cancellation_fee", "flags": "BIL"}
+{"text": "i have to check the early exit fee will uhelp me", "category": "CANCEL", "intent": "check_cancellation_fee", "flags": "BCILPQ"}
+{"text": "want help seeing thecancellation fees", "category": "CANCEL", "intent": "check_cancellation_fee", "flags": "BLMQZ"}
+{"text": "assistance seeing the cancellation charge", "category": "CANCEL", "intent": "check_cancellation_fee", "flags": "BL"}
+{"text": "I'm trying to see the early exit fees", "category": "CANCEL", "intent": "check_cancellation_fee", "flags": "BLMQ"}
+{"text": "could you help me find the bill #00108?", "category": "INVOICE", "intent": "check_invoice", "flags": "BILP"}
+{"text": "i need assistance to look for the invoice from {{Person Name}}", "category": "INVOICE", "intent": "check_invoice", "flags": "BLQ"}
+{"text": "I do not know how I can locate my bills from {{Person Name}}", "category": "INVOICE", "intent": "check_invoice", "flags": "BELM"}
+{"text": "seeing invoices from {{Person Name}}", "category": "INVOICE", "intent": "check_invoice", "flags": "BKLM"}
+{"text": "how do I look for the fucking invoices from {{Person Name}}?", "category": "INVOICE", "intent": "check_invoice", "flags": "BILMW"}
+{"text": "where can I check what payment options are allowed?", "category": "PAYMENT", "intent": "check_payment_methods", "flags": "BIL"}
+{"text": "can I list the available payment methods?", "category": "PAYMENT", "intent": "check_payment_methods", "flags": "BIL"}
+{"text": "want help to see the available payment modalities", "category": "PAYMENT", "intent": "check_payment_methods", "flags": "BLQ"}
+{"text": "could i check ur  accepted payment modalities", "category": "PAYMENT", "intent": "check_payment_methods", "flags": "BILPQZ"}
+{"text": "could you help me listing the allowed payment modalities?", "category": "PAYMENT", "intent": "check_payment_methods", "flags": "BILP"}
+{"text": "i dont know what i need to do to see ur reimbursement policy", "category": "REFUND", "intent": "check_refund_policy", "flags": "BLQ"}
+{"text": "I want help seeing in which cases can I ask to be refunded", "category": "REFUND", "intent": "check_refund_policy", "flags": "BL"}
+{"text": "help me seeing in which situations can I request a refund", "category": "REFUND", "intent": "check_refund_policy", "flags": "BL"}
+{"text": "can ya help me see in which situations can i ask for refunds", "category": "REFUND", "intent": "check_refund_policy", "flags": "BILQ"}
+{"text": "show me in which cases can I request to be reimbursed", "category": "REFUND", "intent": "check_refund_policy", "flags": "BL"}
+{"text": "i dont know how to make a reclamation against ur company", "category": "FEEDBACK", "intent": "complaint", "flags": "BLQ"}
+{"text": "can you help me make a reclamation against your company?", "category": "FEEDBACK", "intent": "complaint", "flags": "BIL"}
+{"text": "lodge customer complaint against your organization", "category": "FEEDBACK", "intent": "complaint", "flags": "BKL"}
+{"text": "my experience with you was too bad, lodge a complaint", "category": "FEEDBACK", "intent": "complaint", "flags": "BCL"}
+{"text": "help lodging a consumer claim", "category": "FEEDBACK", "intent": "complaint", "flags": "BL"}
+{"text": "where can I check what hours customer support available is?", "category": "CONTACT", "intent": "contact_customer_service", "flags": "BIL"}
+{"text": "can uhelp me to call customre assistance", "category": "CONTACT", "intent": "contact_customer_service", "flags": "BILQZ"}
+{"text": "how to get in touch with goddamn customer service", "category": "CONTACT", "intent": "contact_customer_service", "flags": "BILQW"}
+{"text": "i want assistance to call customer support", "category": "CONTACT", "intent": "contact_customer_service", "flags": "BLQ"}
+{"text": "I need assistance talkig to fucking customer support", "category": "CONTACT", "intent": "contact_customer_service", "flags": "BLWZ"}
+{"text": "I want to chat with a person", "category": "CONTACT", "intent": "contact_human_agent", "flags": "BL"}
+{"text": "help talking with someone", "category": "CONTACT", "intent": "contact_human_agent", "flags": "BL"}
+{"text": "could uhelp me to speak to a live agent", "category": "CONTACT", "intent": "contact_human_agent", "flags": "BILPQ"}
+{"text": "I do not know how to talk to a human agent", "category": "CONTACT", "intent": "contact_human_agent", "flags": "BEL"}
+{"text": "want help talking to someone", "category": "CONTACT", "intent": "contact_human_agent", "flags": "BLQ"}
+{"text": "i have problems  with opening a {{Account Category}} account", "category": "ACCOUNT", "intent": "create_account", "flags": "BLMQZ"}
+{"text": "open a platinum acount for my dad", "category": "ACCOUNT", "intent": "create_account", "flags": "BLZ"}
+{"text": "open standard account for wife", "category": "ACCOUNT", "intent": "create_account", "flags": "BKL"}
+{"text": "where to create a {{Account Type}} account?", "category": "ACCOUNT", "intent": "create_account", "flags": "BI"}
+{"text": "i need help with opening my platinum account", "category": "ACCOUNT", "intent": "create_account", "flags": "BLQ"}
+{"text": "I don't know what to do to remove the premium account", "category": "ACCOUNT", "intent": "delete_account", "flags": "BL"}
+{"text": "how to cancel a {{Account Type}} account?", "category": "ACCOUNT", "intent": "delete_account", "flags": "BIL"}
+{"text": "help me canceling the {{Account Category}} account", "category": "ACCOUNT", "intent": "delete_account", "flags": "BL"}
+{"text": "would you give me information about my {{Account Type}} account removal?", "category": "ACCOUNT", "intent": "delete_account", "flags": "BILP"}
+{"text": "can you give me information about standard account removals?", "category": "ACCOUNT", "intent": "delete_account", "flags": "BILM"}
+{"text": "I want to check the methods for delivery", "category": "DELIVERY", "intent": "delivery_options", "flags": "BL"}
+{"text": "I have to check what shipment methods are there", "category": "DELIVERY", "intent": "delivery_options", "flags": "BLM"}
+{"text": "assistance seeing what options for delivery are there", "category": "DELIVERY", "intent": "delivery_options", "flags": "BLM"}
+{"text": "I'm calling to see the shipment methods", "category": "DELIVERY", "intent": "delivery_options", "flags": "BLQ"}
+{"text": "I'm looking for the shipment methods help me find them", "category": "DELIVERY", "intent": "delivery_options", "flags": "BCELQ"}
+{"text": "help me checking how long it takes for the order to arrive", "category": "DELIVERY", "intent": "delivery_period", "flags": "BL"}
+{"text": "need assistance seeing when my shipment is gonna arrive", "category": "DELIVERY", "intent": "delivery_period", "flags": "BLQ"}
+{"text": "help me to check how soon can I expect my article", "category": "DELIVERY", "intent": "delivery_period", "flags": "BL"}
+{"text": "want help seeing how soon can i expect the parcel", "category": "DELIVERY", "intent": "delivery_period", "flags": "BLQ"}
+{"text": "I need to see how soon can I expect my item, help me", "category": "DELIVERY", "intent": "delivery_period", "flags": "BCL"}
+{"text": "need to modify the user details how can i do it", "category": "ACCOUNT", "intent": "edit_account", "flags": "BCILMQ"}
+{"text": "edit details on {{Account Category}} account", "category": "ACCOUNT", "intent": "edit_account", "flags": "BKLM"}
+{"text": "need to modify the bloody info on my user could uhelp me", "category": "ACCOUNT", "intent": "edit_account", "flags": "BCILPQW"}
+{"text": "need help to modify the details included on my profile", "category": "ACCOUNT", "intent": "edit_account", "flags": "BLMQ"}
+{"text": "how to correct the data on my user account?", "category": "ACCOUNT", "intent": "edit_account", "flags": "BIL"}
+{"text": "what do I have to do to get my invoice from {{Person Name}}?", "category": "INVOICE", "intent": "get_invoice", "flags": "BIL"}
+{"text": "need assistance getting the invokce #12588", "category": "INVOICE", "intent": "get_invoice", "flags": "BQZ"}
+{"text": "how to get bill #85632", "category": "INVOICE", "intent": "get_invoice", "flags": "BILQ"}
+{"text": "getting invoice from five months ago", "category": "INVOICE", "intent": "get_invoice", "flags": "BKM"}
+{"text": "I don't know what to do to get my bills from {{Person Name}}", "category": "INVOICE", "intent": "get_invoice", "flags": "BLM"}
+{"text": "i need help to ask for a refund of my money", "category": "REFUND", "intent": "get_refund", "flags": "BLQ"}
+{"text": "is it possible to obtain reimbursements of my money", "category": "REFUND", "intent": "get_refund", "flags": "BILMQ"}
+{"text": "is it possible to get a reimbursement?", "category": "REFUND", "intent": "get_refund", "flags": "BIL"}
+{"text": "how long till i receive my rebate of money", "category": "REFUND", "intent": "get_refund", "flags": "BILQ"}
+{"text": "i need assistance asdking for compensations", "category": "REFUND", "intent": "get_refund", "flags": "BLMQZ"}
+{"text": "need help receiving ur cororate newsletter", "category": "SUBSCRIPTION", "intent": "newsletter_subscription", "flags": "BLQZ"}
+{"text": "i cant subscribe to the newsletter", "category": "SUBSCRIPTION", "intent": "newsletter_subscription", "flags": "BLQ"}
+{"text": "can I receive your company newsletter?", "category": "SUBSCRIPTION", "intent": "newsletter_subscription", "flags": "BIL"}
+{"text": "i dont know what i need to do to subscribe to ur newsletter", "category": "SUBSCRIPTION", "intent": "newsletter_subscription", "flags": "BLQ"}
+{"text": "can you help me to cancel my newsletter subscription?", "category": "SUBSCRIPTION", "intent": "newsletter_subscription", "flags": "BIL"}
+{"text": "i try to inform of an error with online payments", "category": "PAYMENT", "intent": "payment_issue", "flags": "BLMQ"}
+{"text": "can you help me inform of a problem with payment?", "category": "PAYMENT", "intent": "payment_issue", "flags": "BIL"}
+{"text": "i want help solving a trouble with online payments", "category": "PAYMENT", "intent": "payment_issue", "flags": "BLMQ"}
+{"text": "I do not know what I need to do to report payment problems", "category": "PAYMENT", "intent": "payment_issue", "flags": "BELM"}
+{"text": "I want assistance notifying of an error with online payment", "category": "PAYMENT", "intent": "payment_issue", "flags": "BL"}
+{"text": "I want help doing a purchase", "category": "ORDER", "intent": "place_order", "flags": "BL"}
+{"text": "where can I buy a product?", "category": "ORDER", "intent": "place_order", "flags": "BIL"}
+{"text": "order a few of your article", "category": "ORDER", "intent": "place_order", "flags": "BLM"}
+{"text": "I want help to acquire several  of your product", "category": "ORDER", "intent": "place_order", "flags": "BLMZ"}
+{"text": "I want assistance acquiring several items", "category": "ORDER", "intent": "place_order", "flags": "BLM"}
+{"text": "where do I retrieve my user access key?", "category": "ACCOUNT", "intent": "recover_password", "flags": "BIL"}
+{"text": "I can't redtore my bloody user pwd", "category": "ACCOUNT", "intent": "recover_password", "flags": "BLNQWZ"}
+{"text": "help me retrieving the password of my user", "category": "ACCOUNT", "intent": "recover_password", "flags": "BL"}
+{"text": "how to reset my user profile key?", "category": "ACCOUNT", "intent": "recover_password", "flags": "BIL"}
+{"text": "how do i reset the pin code of my account", "category": "ACCOUNT", "intent": "recover_password", "flags": "BILQ"}
+{"text": "want assistance to notify of an issue with sign-up", "category": "ACCOUNT", "intent": "registration_problems", "flags": "BLQ"}
+{"text": "I don't know how to inform of a signup problem", "category": "ACCOUNT", "intent": "registration_problems", "flags": "BL"}
+{"text": "i cant register how could i notify of sign-up issues", "category": "ACCOUNT", "intent": "registration_problems", "flags": "BCILMNPQ"}
+{"text": "where can I report a problem with sign-up?", "category": "ACCOUNT", "intent": "registration_problems", "flags": "BIL"}
+{"text": "want assistance reporting a sign-up issue", "category": "ACCOUNT", "intent": "registration_problems", "flags": "BLQ"}
+{"text": "I need assistance to submit my feedback about your products", "category": "FEEDBACK", "intent": "review", "flags": "BL"}
+{"text": "want assistance to write an opinion about ur productd", "category": "FEEDBACK", "intent": "review", "flags": "BLQZ"}
+{"text": "can you help me write a comment for your products?", "category": "FEEDBACK", "intent": "review", "flags": "BIL"}
+{"text": "i have got to leave a review for a product i nee help", "category": "FEEDBACK", "intent": "review", "flags": "BCLQZ"}
+{"text": "I want to send feedback for your company, help me", "category": "FEEDBACK", "intent": "review", "flags": "BCL"}
+{"text": "I have a problem setting a delivery address up", "category": "SHIPPING", "intent": "set_up_shipping_address", "flags": "BL"}
+{"text": "how can i set up my new shipping address", "category": "SHIPPING", "intent": "set_up_shipping_address", "flags": "BILQ"}
+{"text": "I try to submit a new delivery address", "category": "SHIPPING", "intent": "set_up_shipping_address", "flags": "BL"}
+{"text": "i have to submita secondary shipping address help me", "category": "SHIPPING", "intent": "set_up_shipping_address", "flags": "BCLQZ"}
+{"text": "i have a problem setting up my secondary shipping address", "category": "SHIPPING", "intent": "set_up_shipping_address", "flags": "BLQ"}
+{"text": "use {{Account Category}} account", "category": "ACCOUNT", "intent": "switch_account", "flags": "BK"}
+{"text": "wanna use the standard profile help me", "category": "ACCOUNT", "intent": "switch_account", "flags": "BCLQ"}
+{"text": "use another account", "category": "ACCOUNT", "intent": "switch_account", "flags": "BK"}
+{"text": "I need to switch to the standard acconut", "category": "ACCOUNT", "intent": "switch_account", "flags": "BZ"}
+{"text": "wanna use the pro pprofile", "category": "ACCOUNT", "intent": "switch_account", "flags": "BLQZ"}
+{"text": "i do not know how i can check the eta of order {{Order Number}}", "category": "ORDER", "intent": "track_order", "flags": "BEQ"}
+{"text": "i do notknow what to do to locate order {{Order Number}}", "category": "ORDER", "intent": "track_order", "flags": "BELQZ"}
+{"text": "eta fo order {{Order Number}}", "category": "ORDER", "intent": "track_order", "flags": "BKQZ"}
+{"text": "assistance to check the ETA of the purchase {{Order Number}}", "category": "ORDER", "intent": "track_order", "flags": "BL"}
+{"text": "I have to see the ETA of order {{Order Number}}, how to do it?", "category": "ORDER", "intent": "track_order", "flags": "BCIL"}
+{"text": "help me to see the refund status", "category": "REFUND", "intent": "track_refund", "flags": "BL"}
+{"text": "I have got to see the status of my rebate, I need assistance", "category": "REFUND", "intent": "track_refund", "flags": "BCL"}
+{"text": "need to know if there is anything new on the restitution", "category": "REFUND", "intent": "track_refund", "flags": "BLQ"}
+{"text": "i have got to see my compensation current status", "category": "REFUND", "intent": "track_refund", "flags": "BLQ"}
+{"text": "I don't know how to check my restitution status", "category": "REFUND", "intent": "track_refund", "flags": "BL"}
