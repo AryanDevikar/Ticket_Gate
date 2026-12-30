@@ -8,7 +8,7 @@ jobs:
       run:
         shell: powershell
     env:
-      MODEL: qwen2.5:7b
+      MODEL: qwen2.5:3b
     steps:
       - uses: actions/checkout@v5
       - run: python -m venv .venv
